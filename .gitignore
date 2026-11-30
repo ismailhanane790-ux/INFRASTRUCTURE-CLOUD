@@ -1,0 +1,11 @@
+﻿# Fichiers sensibles et secrets
+.env
+.env.*
+secrets.yml
+credentials.json
+
+# Cles privees et certificats
+*.pem
+*.key
+*.ppk
+id_rsa
